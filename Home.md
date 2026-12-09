@@ -1,4 +1,4 @@
-Welcome to the legion-mal wiki!
+# Welcome to the legion-mal wiki!
 
 Algun texto de relleno
 
